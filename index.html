@@ -65,13 +65,8 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--b);outline-offset:3
 .scene{max-width:1240px;margin:0 auto;padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
 .fig{position:relative;aspect-ratio:900/620;border-radius:24px;overflow:hidden;border:1px solid var(--line);background:#0A0F1D}
 .fig>svg{position:absolute;inset:0;width:100%;height:100%;display:block}
-.som{position:absolute;left:14px;bottom:14px;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px 0 12px;border-radius:999px;border:1.5px solid rgba(245,248,255,.35);background:rgba(7,10,17,.78);color:var(--ink);font:700 15px var(--txt);cursor:pointer}
-.som:hover{border-color:var(--ink)}
-.som svg{width:22px;height:22px}
-.som .on{display:none}
-.som[aria-pressed=true]{background:var(--ink);color:#04060B;border-color:var(--ink)}
-.som[aria-pressed=true] .on{display:inline}
-.som[aria-pressed=true] .off{display:none}
+.somb{position:absolute;top:12px;right:12px;z-index:3;display:inline-flex;align-items:center;justify-content:center;gap:8px;height:48px;min-width:48px;padding:0 17px 0 13px;border-radius:24px;border:1.5px solid rgba(255,255,255,.3);background:rgba(24,24,27,.9);color:#fff;font:inherit;font-weight:800;font-size:16px;line-height:1;white-space:nowrap;cursor:pointer;-webkit-tap-highlight-color:transparent;box-shadow:0 4px 14px rgba(0,0,0,.28)}.somb svg{width:22px;height:22px;flex:none;fill:currentColor}.somb .i2{display:none}.somb.min,.somb.on{padding:0;width:48px}.somb.min span,.somb.on span{display:none}.somb.on{background:#B3261E;border-color:#B3261E}.somb.on .i1{display:none}.somb.on .i2{display:block}.somb:focus-visible{outline:3px solid #fff;outline-offset:2px;box-shadow:0 0 0 6px #14213D}
+.fig>svg{cursor:pointer}
 .skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:#04060B;padding:10px 16px;border-radius:999px;font-weight:700;z-index:9}
 .skip:focus{left:12px}
 .cap{margin:12px 0 0;font-size:14px;color:var(--mut)}
@@ -261,8 +256,7 @@ footer .brand b{font-size:16px}
 <g style="color:#2BE38A"><use href="#beam"/><use href="#car"/><animateMotion dur="12s" begin="-4.51s" repeatCount="indefinite" rotate="auto" calcMode="linear" keyPoints="0;1;1" keyTimes="0;.9367;1"><mpath href="#pE" xlink:href="#pE"/></animateMotion></g>
 </g>
 </svg>
-<button class="som" id="som" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path class="on" d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path class="off" d="M16.5 9.5l5 5M21.5 9.5l-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span id="somTxt">Ligar o som</span></button>
-<audio id="aud" src="avenida.mp3" preload="none"></audio>
+<button class="somb" id="somb" type="button" aria-pressed="false" aria-label="Toque pra tocar o som"><svg class="i1" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3.5v11.1a3.5 3.5 0 1 0 2 3.15V8.2l7-1.75v6.15a3.5 3.5 0 1 0 2 3.15V2z"/></svg><svg class="i2" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg><span>Toque pra tocar</span></button>
 </div>
 <p class="cap">O painel JC LED em cima da Lotérica da Avenida, na esquina da Av. 6 de Agosto com a Av. Newton Prado.</p>
 </div>
@@ -340,12 +334,22 @@ const cena=document.getElementById('cena');
 const mq=window.matchMedia?window.matchMedia('(prefers-reduced-motion: reduce)'):null;
 const calma=()=>{if(cena&&cena.pauseAnimations&&mq&&mq.matches)cena.pauseAnimations();};
 calma();
-const bt=document.getElementById('som'),au=document.getElementById('aud'),tx=document.getElementById('somTxt');
-const som=on=>{bt.setAttribute('aria-pressed',on?'true':'false');tx.textContent=on?'Desligar o som':'Ligar o som';};
-if(bt&&au){au.volume=.6;
-bt.addEventListener('click',()=>{if(au.paused){au.currentTime=0;const p=au.play();som(true);if(p&&p.catch)p.catch(()=>som(false));}else{au.pause();som(false);}});
-au.addEventListener('ended',()=>{if(bt.getAttribute('aria-pressed')==='true')setTimeout(()=>{if(bt.getAttribute('aria-pressed')==='true'){au.currentTime=0;au.play().catch(()=>som(false));}},2500);});
-document.addEventListener('visibilitychange',()=>{if(document.hidden&&!au.paused){au.pause();som(false);}});}
+function ligaSom(b,au,inicia,ativo){
+  if(!b)return;
+  function est(t){b.classList.toggle("on",t);if(t)b.classList.add("min");b.setAttribute("aria-pressed",t?"true":"false");b.setAttribute("aria-label",t?"Pausar o som":"Toque pra tocar o som");}
+  au.addEventListener("playing",function(){if(ativo())est(true);});
+  ["pause","ended"].forEach(function(e){au.addEventListener(e,function(){est(false);});});
+  b.addEventListener("click",function(ev){ev.stopPropagation();if(b.classList.contains("on")){try{au.pause();}catch(x){}}else{b.classList.add("min");inicia();}});
+  setTimeout(function(){b.classList.add("min");},7000);
+}
+const sb=document.getElementById('somb');
+const au=new Audio();au.preload='none';
+const carrega=()=>{au.src='avenida.mp3';au.preload='auto';au.load();};
+if(document.readyState==='complete')carrega();else window.addEventListener('load',carrega);
+const toca=()=>{try{au.currentTime=0;}catch(x){}const p=au.play();if(p&&p.catch)p.catch(()=>{});};
+ligaSom(sb,au,toca,()=>true);
+if(cena)cena.addEventListener('click',()=>{if(au.paused){sb.classList.add('min');toca();}});
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&!au.paused)au.pause();});
 if(mq&&mq.addEventListener)mq.addEventListener('change',()=>{if(!cena)return;mq.matches?cena.pauseAnimations():cena.unpauseAnimations();});
 }
 </script>
