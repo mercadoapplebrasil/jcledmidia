@@ -344,9 +344,9 @@ function ligaSom(b,au,inicia,ativo){
 }
 const sb=document.getElementById('somb');
 const au=new Audio();au.preload='none';
-const carrega=()=>{au.src='vinheta.mp3?v=2';au.preload='auto';au.load();};
+const carrega=()=>{au.src='vinheta.mp3?v=3';au.preload='auto';au.load();};
 if(document.readyState==='complete')carrega();else window.addEventListener('load',carrega);
-const toca=()=>{try{au.currentTime=0;}catch(x){}const p=au.play();if(p&&p.catch)p.catch(()=>{});};
+const toca=()=>{if(au.ended){try{au.currentTime=0;}catch(x){}}const p=au.play();if(p&&p.catch)p.catch(()=>{});};
 ligaSom(sb,au,toca,()=>true);
 if(cena)cena.addEventListener('click',()=>{if(au.paused){sb.classList.add('min');toca();}});
 document.addEventListener('visibilitychange',()=>{if(document.hidden&&!au.paused)au.pause();});
