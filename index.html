@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JC LED · Painel da Avenida</title>
+<meta name="description" content="JC LED, o painel de LED da Lotérica da Avenida, na Av. 6 de Agosto com a Av. Newton Prado, em Pirassununga/SP. Site em breve. Anuncie a sua marca no painel.">
+<meta name="theme-color" content="#070A11">
+<link rel="canonical" href="https://jcledmidia.com.br/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="JC LED · Painel da Avenida">
+<meta property="og:description" content="O painel de LED da Lotérica da Avenida, em Pirassununga/SP. Anuncie a sua marca no painel.">
+<meta property="og:url" content="https://jcledmidia.com.br/">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='112' fill='%2304060B'/%3E%3Cg fill='%23F5F8FF'%3E%3Ccircle cx='160' cy='128' r='14'/%3E%3Ccircle cx='192' cy='128' r='14'/%3E%3Ccircle cx='224' cy='128' r='14'/%3E%3Ccircle cx='224' cy='160' r='14'/%3E%3Ccircle cx='224' cy='192' r='14'/%3E%3Ccircle cx='224' cy='224' r='14'/%3E%3Ccircle cx='224' cy='256' r='14'/%3E%3Ccircle cx='96' cy='288' r='14'/%3E%3Ccircle cx='224' cy='288' r='14'/%3E%3Ccircle cx='128' cy='320' r='14'/%3E%3Ccircle cx='160' cy='320' r='14'/%3E%3Ccircle cx='192' cy='320' r='14'/%3E%3Ccircle cx='320' cy='128' r='14'/%3E%3Ccircle cx='352' cy='128' r='14'/%3E%3Ccircle cx='384' cy='128' r='14'/%3E%3Ccircle cx='288' cy='160' r='14'/%3E%3Ccircle cx='416' cy='160' r='14'/%3E%3Ccircle cx='288' cy='192' r='14'/%3E%3Ccircle cx='288' cy='224' r='14'/%3E%3Ccircle cx='288' cy='256' r='14'/%3E%3Ccircle cx='288' cy='288' r='14'/%3E%3Ccircle cx='416' cy='288' r='14'/%3E%3Ccircle cx='320' cy='320' r='14'/%3E%3Ccircle cx='352' cy='320' r='14'/%3E%3Ccircle cx='384' cy='320' r='14'/%3E%3C/g%3E%3Ccircle cx='224' cy='384' r='14' fill='%23FF3B5C'/%3E%3Ccircle cx='256' cy='384' r='14' fill='%232BE38A'/%3E%3Ccircle cx='288' cy='384' r='14' fill='%233D8BFF'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Unbounded:wght@700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: aviso de "em breve" de um painel de rua, local e caloroso
+   IDEA a avenida à noite, onde o painel de LED é a coisa mais acesa da cidade
+   PICTURE cena noturna: Lotérica da Avenida com o painel JC LED aceso em cima e carros rodando na rotatória em frente
+   COLOUR noite #070A11, LED branco #F5F8FF, vermelho #FF3B5C, verde #2BE38A, azul #3D8BFF, azul da lotérica #163A8F
+   TYPE Unbounded 800 nos títulos + Space Grotesk no texto
+   LAYOUT título no topo e a cena inteira embaixo; no celular: título, cena, botões e as faixas empilhadas */
+:root{color-scheme:dark;--bg:#070A11;--bg2:#0B101B;--card:#0F1522;--line:#1E2738;--line2:#33405A;--ink:#F5F8FF;--mut:#A6AFBF;--r:#FF3B5C;--g:#2BE38A;--b:#3D8BFF;--disp:'Unbounded',system-ui,sans-serif;--txt:'Space Grotesk',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif}
+:root[data-theme=light]{color-scheme:dark}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 var(--txt);overflow-x:clip;-webkit-font-smoothing:antialiased}
+img,svg{max-width:100%}
+a{color:var(--b)}
+.w{max-width:1240px;margin:0 auto;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:18px;padding-bottom:6px}
+.brand{display:flex;align-items:center;gap:12px;color:var(--ink);text-decoration:none}
+.brand svg{width:42px;height:42px;flex:none;filter:drop-shadow(0 0 10px rgba(61,139,255,.35))}
+.brand b{display:block;font:800 19px/1 var(--disp);letter-spacing:-.01em}
+.brand small{display:block;margin-top:4px;font-size:13px;color:var(--mut)}
+.mini{font-weight:700;font-size:15px;color:var(--ink);text-decoration:none;border:1.5px solid var(--line2);border-radius:999px;min-height:44px;padding:0 18px;display:inline-flex;align-items:center}
+.mini:hover{border-color:var(--ink)}
+.hero{display:grid;gap:18px 48px;align-items:end;padding-top:clamp(22px,4vw,44px);padding-bottom:clamp(20px,3vw,32px)}
+h1{margin:0;font:800 clamp(30px,4.6vw,52px)/1.05 var(--disp);letter-spacing:-.02em;text-wrap:balance}
+.lead{margin:0;color:var(--mut);max-width:34em}
+.lead b{color:var(--ink);font-weight:500}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 22px;border-radius:999px;font-weight:700;font-size:16px;text-decoration:none;white-space:nowrap}
+.btn.p{background:var(--ink);color:#04060B}
+.btn.p:hover{background:#fff;box-shadow:0 0 0 4px rgba(245,248,255,.14)}
+.btn.s{border:1.5px solid var(--line2);color:var(--ink)}
+.btn.s:hover{border-color:var(--ink)}
+.btn svg{width:20px;height:20px;flex:none}
+a:focus-visible,button:focus-visible{outline:3px solid var(--b);outline-offset:3px}
+.scene{max-width:1240px;margin:0 auto;padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.fig{position:relative;aspect-ratio:900/620;border-radius:24px;overflow:hidden;border:1px solid var(--line);background:#0A0F1D}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.cap{margin:12px 0 0;font-size:14px;color:var(--mut)}
+.band{padding-top:clamp(40px,6vw,76px);padding-bottom:clamp(40px,6vw,76px)}
+.band+.band{border-top:1px solid var(--line)}
+h2{margin:0 0 14px;font:700 clamp(26px,3.4vw,38px)/1.08 var(--disp);letter-spacing:-.02em;text-wrap:balance}
+.two{display:grid;gap:28px 56px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(10.5em,1fr));gap:14px}
+.fact{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 18px 16px}
+.fact b{display:block;font:800 clamp(28px,3.4vw,40px)/1 var(--disp);letter-spacing:-.02em;white-space:nowrap}
+.fact span{display:block;margin-top:10px;font-size:15px;line-height:1.4;color:var(--mut)}
+.fact:nth-child(1) b{color:var(--g)}
+.fact:nth-child(2) b{color:var(--b)}
+.fact:nth-child(3) b{color:var(--r)}
+.mail{margin:14px 0 0;font-size:15px;color:var(--mut)}
+.mail b{color:var(--ink);font-weight:500;overflow-wrap:anywhere}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19em),1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px}
+.card h3{margin:0 0 12px;font:700 20px/1.2 var(--disp)}
+.card p{margin:0 0 10px;color:var(--mut);font-size:16px}
+.card p b{display:block;color:var(--ink);font-weight:500}
+.card .btns{margin-top:16px}
+.sites{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16em),1fr));gap:14px;margin-top:8px}
+.site{display:flex;flex-direction:column;gap:6px;min-height:44px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;color:var(--ink);text-decoration:none;transition:border-color .2s}
+.site:hover{border-color:var(--line2)}
+.site b{font:700 18px/1.2 var(--disp)}
+.site i{font-style:normal;color:var(--b);font-weight:700;font-size:15px}
+.site span{color:var(--mut);font-size:15px;line-height:1.45}
+footer{border-top:1px solid var(--line);padding-top:28px;padding-bottom:36px;color:var(--mut);font-size:14px;display:flex;flex-wrap:wrap;gap:10px 28px;align-items:center;justify-content:space-between}
+footer .brand b{font-size:16px}
+@media(min-width:900px){.hero{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}.two{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);align-items:start}}
+@media(max-width:600px){.scene{padding-left:0;padding-right:0}.fig{aspect-ratio:600/620;border-radius:0;border-left:0;border-right:0}.cap{padding:0 16px}.btn{flex:1 1 auto}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.fact b{font-size:26px}}
+.sv text{font-family:var(--disp);font-weight:800}
+.sv .t2{font-family:var(--txt);font-weight:700}
+.m{opacity:0;animation:msg 16s steps(1,end) infinite}
+.m1{animation-delay:0s}
+.m2{animation-delay:-12s}
+.m3{animation-delay:-8s}
+.m4{animation-delay:-4s}
+@keyframes msg{0%{opacity:1}25%{opacity:0}100%{opacity:0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.m{animation:none}.m1{opacity:1}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+<defs>
+<g id="jcmark">
+<g fill="#F5F8FF">
+<circle cx="160" cy="128" r="12"/><circle cx="192" cy="128" r="12"/><circle cx="224" cy="128" r="12"/><circle cx="224" cy="160" r="12"/><circle cx="224" cy="192" r="12"/><circle cx="224" cy="224" r="12"/><circle cx="224" cy="256" r="12"/><circle cx="96" cy="288" r="12"/><circle cx="224" cy="288" r="12"/><circle cx="128" cy="320" r="12"/><circle cx="160" cy="320" r="12"/><circle cx="192" cy="320" r="12"/>
+<circle cx="320" cy="128" r="12"/><circle cx="352" cy="128" r="12"/><circle cx="384" cy="128" r="12"/><circle cx="288" cy="160" r="12"/><circle cx="416" cy="160" r="12"/><circle cx="288" cy="192" r="12"/><circle cx="288" cy="224" r="12"/><circle cx="288" cy="256" r="12"/><circle cx="288" cy="288" r="12"/><circle cx="416" cy="288" r="12"/><circle cx="320" cy="320" r="12"/><circle cx="352" cy="320" r="12"/><circle cx="384" cy="320" r="12"/>
+</g>
+<circle cx="224" cy="384" r="12" fill="#FF3B5C"/><circle cx="256" cy="384" r="12" fill="#2BE38A"/><circle cx="288" cy="384" r="12" fill="#3D8BFF"/>
+</g>
+</defs>
+</svg>
+
+<header class="w top">
+<a class="brand" href="#" aria-label="JC LED, Painel da Avenida">
+<svg viewBox="0 0 512 512" aria-hidden="true"><rect x="4" y="4" width="504" height="504" rx="112" fill="#04060B" stroke="#1C2434" stroke-width="8"/><use href="#jcmark"/></svg>
+<span><b>JC LED</b><small>Painel da Avenida</small></span>
+</a>
+<a class="mini" href="#anuncie">Anuncie</a>
+</header>
+
+<main>
+<section class="w hero">
+<h1>Aguarde. O site do painel de LED da avenida está chegando.</h1>
+<div>
+<p class="lead">O painel <b>JC LED</b> fica no prédio da <b>Lotérica da Avenida</b>, em Pirassununga, e acende todos os dias das 6h à meia-noite. Quer a sua marca nele? Fale com a gente.</p>
+<div class="btns">
+<a class="btn p" href="mailto:jcledmidia@gmail.com?subject=Quero%20anunciar%20no%20painel%20JC%20LED"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v12H4z M4 7l8 6 8-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>Quero anunciar</a>
+<a class="btn s" href="#onde">Como chegar</a>
+</div>
+</div>
+</section>
+
+<div class="scene">
+<div class="fig">
+<svg class="sv" id="cena" viewBox="0 0 900 620" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Ilustração à noite: o painel de LED JC LED aceso em cima da Lotérica da Avenida, com carros rodando na rotatória em frente" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<defs>
+<radialGradient id="halo" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#5B8CFF" stop-opacity=".45"/><stop offset=".55" stop-color="#2BE38A" stop-opacity=".10"/><stop offset="1" stop-color="#0A0F1D" stop-opacity="0"/></radialGradient>
+<radialGradient id="poca" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#FFD27A" stop-opacity=".30"/><stop offset="1" stop-color="#FFD27A" stop-opacity="0"/></radialGradient>
+<filter id="soft" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="9"/></filter>
+<pattern id="ledgrid" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 0H4M0 0V4" stroke="#04060B" stroke-width="1.3" opacity=".85"/></pattern>
+<pattern id="zebH" width="20" height="20" patternUnits="userSpaceOnUse"><rect width="20" height="10" fill="#E8EDF5"/></pattern>
+<pattern id="zebV" width="20" height="20" patternUnits="userSpaceOnUse"><rect width="10" height="20" fill="#E8EDF5"/></pattern>
+<clipPath id="tela"><rect x="250" y="32" width="400" height="128" rx="4"/></clipPath>
+<g id="car">
+<rect x="-23" y="-11" width="46" height="22" rx="7" fill="currentColor"/>
+<rect x="-10" y="-9" width="20" height="18" rx="5" fill="#000" opacity=".22"/>
+<rect x="9" y="-8.5" width="7" height="17" rx="2.5" fill="#BFD9F2"/>
+<rect x="-16" y="-8" width="5" height="16" rx="2" fill="#BFD9F2" opacity=".75"/>
+<circle cx="21.5" cy="-7" r="2.6" fill="#FFF6C9"/><circle cx="21.5" cy="7" r="2.6" fill="#FFF6C9"/>
+<rect x="-24" y="-9" width="2.6" height="5" rx="1" fill="#FF3B5C"/><rect x="-24" y="4" width="2.6" height="5" rx="1" fill="#FF3B5C"/>
+</g>
+<path id="beam" d="M22 -7L78 -22V22L22 7Z" fill="#FFE9A3" opacity=".2"/>
+<path id="pA" d="M-700 34H-161.46A165 165 0 0 0 -34 161.46V600"/>
+<path id="pD" d="M-700 34H-161.46A165 165 0 0 0 161.46 34H700"/>
+<path id="pB" d="M34 600V161.46A165 165 0 1 0 -161.46 -34H-700"/>
+<path id="pC" d="M700 -34H161.46A165 165 0 0 0 -161.46 -34H-700"/>
+<path id="pE" d="M700 -34H161.46A165 165 0 1 0 -34 161.46V600"/>
+<path id="pF" d="M34 600V161.46A165 165 0 0 0 161.46 34H700"/>
+</defs>
+
+<rect width="900" height="363" fill="#0A0F1D"/>
+<rect y="250" width="900" height="113" fill="#0D1426"/>
+<g id="stars" fill="#F5F8FF"></g>
+<circle cx="172" cy="66" r="17" fill="#EEF2FA"/><circle cx="180" cy="60" r="15" fill="#0A0F1D"/>
+
+<ellipse cx="450" cy="104" rx="340" ry="160" fill="url(#halo)"/>
+
+<g fill="#0F1626">
+<rect y="204" width="92" height="159"/><rect x="84" y="252" width="122" height="111" fill="#121A2C"/><rect x="198" y="226" width="92" height="137"/>
+<rect x="610" y="236" width="96" height="127"/><rect x="700" y="194" width="112" height="169" fill="#121A2C"/><rect x="804" y="250" width="96" height="113"/>
+</g>
+<g fill="#FFD27A">
+<rect x="14" y="222" width="12" height="9" opacity=".7"/><rect x="40" y="246" width="12" height="9" opacity=".45"/><rect x="62" y="222" width="12" height="9" opacity=".55"/><rect x="104" y="270" width="12" height="9" opacity=".6"/><rect x="150" y="294" width="12" height="9" opacity=".4"/><rect x="216" y="244" width="12" height="9" opacity=".55"/><rect x="258" y="270" width="12" height="9" opacity=".7"/>
+<rect x="630" y="256" width="12" height="9" opacity=".6"/><rect x="676" y="282" width="12" height="9" opacity=".45"/><rect x="722" y="214" width="12" height="9" opacity=".7"/><rect x="768" y="240" width="12" height="9" opacity=".5"/><rect x="744" y="290" width="12" height="9" opacity=".6"/><rect x="826" y="270" width="12" height="9" opacity=".55"/><rect x="870" y="296" width="12" height="9" opacity=".4"/>
+</g>
+
+<g>
+<path d="M120 258L56 363H194Z" fill="#FFD27A" opacity=".07"/>
+<rect x="118" y="244" width="6" height="119" fill="#2A3242"/><path d="M121 246q0-14 18-14" fill="none" stroke="#2A3242" stroke-width="5"/><ellipse cx="140" cy="234" rx="12" ry="5" fill="#FFE9A3"/>
+<path d="M780 258L706 363H844Z" fill="#FFD27A" opacity=".07"/>
+<rect x="776" y="244" width="6" height="119" fill="#2A3242"/><path d="M779 246q0-14-18-14" fill="none" stroke="#2A3242" stroke-width="5"/><ellipse cx="760" cy="234" rx="12" ry="5" fill="#FFE9A3"/>
+</g>
+
+<g>
+<rect x="340" y="178" width="12" height="56" fill="#3A4252"/><rect x="548" y="178" width="12" height="56" fill="#3A4252"/>
+<rect x="238" y="22" width="424" height="160" rx="12" fill="#151A24" stroke="#2A3242" stroke-width="3"/>
+<rect x="250" y="32" width="400" height="128" rx="4" fill="#04060B"/>
+<g clip-path="url(#tela)">
+<g class="m m1"><text x="450" y="98" font-size="34" fill="#F5F8FF" text-anchor="middle">ANUNCIE AQUI</text><text class="t2" x="450" y="134" font-size="16" fill="#2BE38A" text-anchor="middle" letter-spacing="2">SUA MARCA NA AVENIDA</text></g>
+<g class="m m2"><use href="#jcmark" transform="translate(264.8 19.2) scale(.3)"/><text x="412" y="112" font-size="44" fill="#F5F8FF">JC LED</text></g>
+<g class="m m3"><text x="450" y="98" font-size="28" fill="#F5F8FF" text-anchor="middle">QUEM PASSA, VÊ.</text><text class="t2" x="450" y="134" font-size="16" fill="#3D8BFF" text-anchor="middle" letter-spacing="2">DAS 6H À MEIA-NOITE</text></g>
+<g class="m m4"><text x="450" y="100" font-size="40" fill="#FF3B5C" text-anchor="middle">EM BREVE</text><text class="t2" x="450" y="136" font-size="16" fill="#F5F8FF" text-anchor="middle" letter-spacing="2">JCLEDMIDIA.COM.BR</text></g>
+</g>
+<rect x="250" y="32" width="400" height="128" rx="4" fill="url(#ledgrid)"/>
+<text class="t2" x="450" y="175" font-size="10" fill="#8B95A7" text-anchor="middle" letter-spacing="3">JC LED</text>
+</g>
+
+<g>
+<rect x="294" y="230" width="312" height="10" rx="3" fill="#0F2A6B"/>
+<rect x="300" y="236" width="300" height="110" fill="#163A8F"/>
+<rect x="320" y="250" width="260" height="30" rx="5" fill="#F5F8FF" opacity=".45" filter="url(#soft)"/>
+<rect x="314" y="248" width="272" height="34" rx="5" fill="#F5F8FF"/>
+<text class="t2" x="450" y="271" font-size="19" fill="#163A8F" text-anchor="middle" letter-spacing=".5">LOTÉRICA DA AVENIDA</text>
+<rect x="300" y="288" width="300" height="9" fill="#EE7B3D"/><rect x="300" y="297" width="300" height="4" fill="#178A47"/>
+<rect x="318" y="310" width="76" height="30" rx="3" fill="#FFD98A"/><path d="M356 310V340" stroke="#163A8F" stroke-width="2"/>
+<rect x="506" y="310" width="76" height="30" rx="3" fill="#FFD98A"/><path d="M544 310V340" stroke="#163A8F" stroke-width="2"/>
+<rect x="422" y="306" width="56" height="40" rx="3" fill="#FFE6A8" stroke="#0F2A6B" stroke-width="2"/><circle cx="470" cy="328" r="2.5" fill="#163A8F"/>
+<rect x="402" y="314" width="15" height="12" rx="2" fill="#F5F8FF"/><text class="t2" x="409.5" y="323.5" font-size="8.5" fill="#163A8F" text-anchor="middle">14</text>
+</g>
+
+<g>
+<rect x="228" y="300" width="5" height="63" fill="#4B5563"/><rect x="168" y="278" width="124" height="28" rx="5" fill="#0E7A3E"/><text class="t2" x="230" y="297" font-size="13" fill="#fff" text-anchor="middle">Av. 6 de Agosto</text>
+<rect x="667" y="300" width="5" height="63" fill="#4B5563"/><rect x="608" y="278" width="124" height="28" rx="5" fill="#0E7A3E"/><text class="t2" x="670" y="297" font-size="13" fill="#fff" text-anchor="middle">Av. Newton Prado</text>
+</g>
+
+<rect y="346" width="900" height="17" fill="#2A303B"/>
+<ellipse cx="356" cy="352" rx="60" ry="8" fill="url(#poca)"/><ellipse cx="544" cy="352" rx="60" ry="8" fill="url(#poca)"/>
+<rect y="361" width="900" height="3" fill="#4B5563"/>
+<rect y="364" width="900" height="256" fill="#1A1F29"/>
+
+<g transform="translate(450 466) scale(1 .5)">
+<path d="M-700 95H-176A200 200 0 0 0 -70 187.35V600H-700Z" fill="#14301F" stroke="#4B5563" stroke-width="4"/>
+<path d="M700 95H176A200 200 0 0 1 70 187.35V600H700Z" fill="#14301F" stroke="#4B5563" stroke-width="4"/>
+<path d="M-700 0H-215M215 0H700M0 215V700" fill="none" stroke="#E8EDF5" stroke-width="5" stroke-dasharray="30 26" opacity=".5"/>
+<rect x="-268" y="-70" width="28" height="140" fill="url(#zebH)" opacity=".55"/>
+<rect x="240" y="-70" width="28" height="140" fill="url(#zebH)" opacity=".55"/>
+<rect x="-70" y="236" width="140" height="28" fill="url(#zebV)" opacity=".55"/>
+<circle r="190" fill="none" stroke="#E8EDF5" stroke-width="3" opacity=".3"/>
+<circle r="135" fill="none" stroke="#E8EDF5" stroke-width="4" stroke-dasharray="24 20" opacity=".45"/>
+<circle r="100" fill="#4B5563"/><circle r="92" fill="#1E6B3C"/>
+<g fill="#FFC53D"><circle cx="-50" cy="-30" r="7"/><circle cx="40" cy="-46" r="7"/><circle cx="58" cy="30" r="7"/><circle cx="-36" cy="48" r="7"/></g>
+<g fill="#FF7A90"><circle cx="-6" cy="-60" r="6"/><circle cx="66" cy="-6" r="6"/><circle cx="6" cy="62" r="6"/><circle cx="-66" cy="6" r="6"/></g>
+<circle r="16" fill="#2BE38A" opacity=".85"/>
+<use href="#car" transform="translate(-330 -160)" style="color:#3D8BFF"/>
+<use href="#car" transform="translate(-262 -160)" style="color:#8B95A7"/>
+<use href="#car" transform="translate(318 -160) rotate(180)" style="color:#E8EDF5"/>
+<g style="color:#FF3B5C"><use href="#beam"/><use href="#car"/><animateMotion dur="12s" begin="-5.66s" repeatCount="indefinite" rotate="auto" calcMode="linear" keyPoints="0;1;1" keyTimes="0;.8482;1"><mpath href="#pD" xlink:href="#pD"/></animateMotion></g>
+<g style="color:#E8EDF5"><use href="#beam"/><use href="#car"/><animateMotion dur="12s" begin="-5.66s" repeatCount="indefinite" rotate="auto" calcMode="linear" keyPoints="0;1;1" keyTimes="0;.8482;1"><mpath href="#pC" xlink:href="#pC"/></animateMotion></g>
+<g style="color:#FFC53D"><use href="#beam"/><use href="#car"/><animateMotion dur="12s" begin="-6.82s" repeatCount="indefinite" rotate="auto" calcMode="linear" keyPoints="0;1;1" keyTimes="0;.6487;1"><mpath href="#pA" xlink:href="#pA"/></animateMotion></g>
+<g style="color:#EE7B3D"><use href="#beam"/><use href="#car"/><animateMotion dur="12s" begin="-0.97s" repeatCount="indefinite" rotate="auto" calcMode="linear" keyPoints="0;1;1" keyTimes="0;.6487;1"><mpath href="#pF" xlink:href="#pF"/></animateMotion></g>
+<g style="color:#3D8BFF"><use href="#beam"/><use href="#car"/><animateMotion dur="12s" begin="-2.12s" repeatCount="indefinite" rotate="auto" calcMode="linear" keyPoints="0;1;1" keyTimes="0;.9367;1"><mpath href="#pB" xlink:href="#pB"/></animateMotion></g>
+<g style="color:#2BE38A"><use href="#beam"/><use href="#car"/><animateMotion dur="12s" begin="-4.51s" repeatCount="indefinite" rotate="auto" calcMode="linear" keyPoints="0;1;1" keyTimes="0;.9367;1"><mpath href="#pE" xlink:href="#pE"/></animateMotion></g>
+</g>
+</svg>
+</div>
+<p class="cap">O painel JC LED em cima da Lotérica da Avenida, na esquina da Av. 6 de Agosto com a Av. Newton Prado.</p>
+</div>
+
+<section class="w band" id="anuncie">
+<div class="two">
+<div>
+<h2>Anuncie no painel</h2>
+<p class="lead">Sua marca no painel de LED da esquina da Av. 6 de Agosto com a Av. Newton Prado, para quem passa de carro, de moto e a pé.</p>
+<div class="btns"><a class="btn p" href="mailto:jcledmidia@gmail.com?subject=Quero%20anunciar%20no%20painel%20JC%20LED">Quero anunciar</a></div>
+<p class="mail">Ou escreva para <b>jcledmidia@gmail.com</b></p>
+</div>
+<div class="facts">
+<div class="fact"><b>100</b><span>vezes por dia que o seu anúncio passa</span></div>
+<div class="fact"><b>18 h</b><span>de painel aceso, todos os dias</span></div>
+<div class="fact"><b>Arte</b><span>criada pela JC LED, no formato do painel</span></div>
+<div class="fact"><b>Vídeo</b><span>do seu anúncio rodando, todo mês</span></div>
+</div>
+</div>
+</section>
+
+<section class="w band" id="onde">
+<h2>Onde fica</h2>
+<div class="cards">
+<div class="card">
+<h3>Lotérica da Avenida</h3>
+<p><b>Av. 6 de Agosto, 14</b>Pirassununga/SP</p>
+<p><b>Segunda a sexta: 8h às 17h30</b>Sábado: 8h às 12h</p>
+<div class="btns">
+<a class="btn s" href="https://www.google.com/maps/search/?api=1&amp;query=Av.+6+de+Agosto,+14,+Pirassununga+SP" target="_blank" rel="noopener">Abrir no mapa</a>
+<a class="btn s" href="https://www.instagram.com/lotoavenidapirassununga/" target="_blank" rel="noopener">Instagram</a>
+</div>
+</div>
+<div class="card">
+<h3>Painel JC LED</h3>
+<p><b>No mesmo prédio da lotérica</b>na esquina com a Av. Newton Prado</p>
+<p><b>Aceso todos os dias</b>das 6h à meia-noite</p>
+<p><b>Contato</b>jcledmidia@gmail.com</p>
+</div>
+</div>
+</section>
+
+<section class="w band" id="sites">
+<h2>Sites da Lotérica da Avenida</h2>
+<div class="sites">
+<a class="site" href="https://lotoavenida.com.br/" target="_blank" rel="noopener"><b>Lotérica da Avenida</b><i>lotoavenida.com.br</i><span>Horário, endereço e as loterias da Caixa.</span></a>
+<a class="site" href="https://loterias24horas.com.br/" target="_blank" rel="noopener"><b>Loterias 24 Horas</b><i>loterias24horas.com.br</i><span>Bolões abertos, com cota pelo WhatsApp ou on-line.</span></a>
+<a class="site" href="https://bolaoloteca.com.br/" target="_blank" rel="noopener"><b>Bolão Loteca</b><i>bolaoloteca.com.br</i><span>A Loteca da semana e o bolão em destaque.</span></a>
+</div>
+</section>
+</main>
+
+<footer class="w">
+<a class="brand" href="#" aria-label="JC LED, Painel da Avenida">
+<svg viewBox="0 0 512 512" aria-hidden="true"><rect x="4" y="4" width="504" height="504" rx="112" fill="#04060B" stroke="#1C2434" stroke-width="8"/><use href="#jcmark"/></svg>
+<span><b>JC LED</b><small>Painel da Avenida · Pirassununga/SP</small></span>
+</a>
+<span>jcledmidia@gmail.com · © 2026 JC LED</span>
+</footer>
+
+<script>
+{
+const g=document.getElementById('stars');
+let s=11;
+const rnd=()=>(s=s*16807%2147483647)/2147483647;
+let out='';
+for(let i=0;i<90;i++){
+const x=Math.round(rnd()*900),y=Math.round(6+rnd()*230),r=(0.6+rnd()*1.1).toFixed(1),o=(0.3+rnd()*0.6).toFixed(2);
+if(x>214&&x<686&&y<206)continue;
+if(Math.hypot(x-172,y-66)<30)continue;
+out+=`<circle cx="${x}" cy="${y}" r="${r}" opacity="${o}"/>`;
+}
+if(g)g.innerHTML=out;
+const cena=document.getElementById('cena');
+const mq=window.matchMedia?window.matchMedia('(prefers-reduced-motion: reduce)'):null;
+const calma=()=>{if(cena&&cena.pauseAnimations&&mq&&mq.matches)cena.pauseAnimations();};
+calma();
+if(mq&&mq.addEventListener)mq.addEventListener('change',()=>{if(!cena)return;mq.matches?cena.pauseAnimations():cena.unpauseAnimations();});
+}
+</script>
+</body>
+</html>
