@@ -131,6 +131,8 @@ html[data-tema="claro"] #rld{color:var(--ink)}
 .temaBt svg{width:16px;height:16px}
 .temaBt .lua,html[data-tema="claro"] .temaBt .sol{display:none}
 html[data-tema="claro"] .temaBt .lua{display:block}
+/* computador: os 4 números em 2 x 2, sem deixar um sozinho na linha */
+@media(min-width:900px){.two .facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 </head>
 <body>
