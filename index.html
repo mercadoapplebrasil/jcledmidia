@@ -30,7 +30,6 @@ b.addEventListener("click",function(){var n=d.getAttribute("data-tema")==="escur
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <meta name="apple-mobile-web-app-title" content="JC LED">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"JC LED","description":"Painel de LED publicitário no prédio da Lotérica da Avenida, em Pirassununga/SP.","url":"https://jcledmidia.com.br/","image":"https://jcledmidia.com.br/og-jcled.jpg","logo":"https://jcledmidia.com.br/icon-512.png","email":"jcledmidia@gmail.com","address":{"@type":"PostalAddress","streetAddress":"Av. 6 de Agosto, 14","addressLocality":"Pirassununga","addressRegion":"SP","addressCountry":"BR"},"openingHours":"Mo-Su 06:00-24:00","sameAs":["https://lotoavenida.com.br/","https://bolaoloteca.com.br/"]}</script>
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='112' fill='%2304060B'/%3E%3Cg fill='%23F5F8FF'%3E%3Ccircle cx='160' cy='128' r='14'/%3E%3Ccircle cx='192' cy='128' r='14'/%3E%3Ccircle cx='224' cy='128' r='14'/%3E%3Ccircle cx='224' cy='160' r='14'/%3E%3Ccircle cx='224' cy='192' r='14'/%3E%3Ccircle cx='224' cy='224' r='14'/%3E%3Ccircle cx='224' cy='256' r='14'/%3E%3Ccircle cx='96' cy='288' r='14'/%3E%3Ccircle cx='224' cy='288' r='14'/%3E%3Ccircle cx='128' cy='320' r='14'/%3E%3Ccircle cx='160' cy='320' r='14'/%3E%3Ccircle cx='192' cy='320' r='14'/%3E%3Ccircle cx='320' cy='128' r='14'/%3E%3Ccircle cx='352' cy='128' r='14'/%3E%3Ccircle cx='384' cy='128' r='14'/%3E%3Ccircle cx='288' cy='160' r='14'/%3E%3Ccircle cx='416' cy='160' r='14'/%3E%3Ccircle cx='288' cy='192' r='14'/%3E%3Ccircle cx='288' cy='224' r='14'/%3E%3Ccircle cx='288' cy='256' r='14'/%3E%3Ccircle cx='288' cy='288' r='14'/%3E%3Ccircle cx='416' cy='288' r='14'/%3E%3Ccircle cx='320' cy='320' r='14'/%3E%3Ccircle cx='352' cy='320' r='14'/%3E%3Ccircle cx='384' cy='320' r='14'/%3E%3C/g%3E%3Ccircle cx='224' cy='384' r='14' fill='%23FF3B5C'/%3E%3Ccircle cx='256' cy='384' r='14' fill='%232BE38A'/%3E%3Ccircle cx='288' cy='384' r='14' fill='%233D8BFF'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Unbounded:wght@700;800&display=swap" rel="stylesheet">
@@ -134,8 +133,19 @@ html[data-tema="claro"] .temaBt .lua{display:block}
 /* computador: os 4 números em 2 x 2, sem deixar um sozinho na linha */
 @media(min-width:900px){.two .facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
+<!--padrao-->
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="twitter:title" content="JC LED · Painel da Avenida">
+<meta name="twitter:description" content="O painel de LED da Lotérica da Avenida, em Pirassununga/SP. Anuncie a sua marca no painel.">
+<style id="padrao">.pular{position:absolute;left:12px;top:-80px;z-index:99999;background:#fff;color:#111;padding:10px 16px;border-radius:10px;font:600 15px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;text-decoration:none;box-shadow:0 4px 18px rgba(0,0,0,.35)}.pular:focus{top:12px;outline:3px solid #1a73e8}</style>
+<!--/padrao-->
 </head>
 <body>
+<a class="pular" href="#conteudo">Ir para o conteúdo</a>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
 <defs>
 <g id="jcmark">
@@ -157,7 +167,7 @@ html[data-tema="claro"] .temaBt .lua{display:block}
 <a class="mini" href="#anuncie">Anuncie</a>
 </header>
 
-<main>
+<main id="conteudo">
 <section class="w hero">
 <h1>Aguarde. O site do painel de LED da avenida está chegando.</h1>
 <div>
