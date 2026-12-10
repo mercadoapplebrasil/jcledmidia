@@ -12,7 +12,7 @@ Atualizado em 09/12/2026. Rotina, padrões e notificações: ver PADRAO.md no re
 - [x] Padrão dos sites (09/12): ícones completos, manifest, link de pular para o conteúdo, cor da barra do navegador por tema, página de Privacidade (link no rodapé) e 404 no visual do site
 - [x] Acessibilidade conferida (axe) nos dois modos de cor, em celular e computador: sem violação (09/12)
 - [x] Seções com botão de expandir e ocultar (secoes.js), estado guardado por visitante (09/12)
-- [x] Vitrine "A JC Mídia também faz o seu site" com os 9 sites: Lotérica da Avenida, Bolão Loteca, Mercado Apple, Gol do Peixe, Carnitas, Time no Vermelho, Rooster Fighter, Folhinha do Brasil e BetTrack (09/12)
+- [x] Vitrine "A JC Mídia também faz o seu site" com os 8 sites: Lotérica da Avenida, Bolão Loteca, Mercado Apple, Gol do Peixe, Carnitas, Time no Vermelho, Rooster Fighter e Folhinha do Brasil (09/12; o BetTrack saiu da vitrine a pedido do Vila)
 
 ## Próximos (em ordem)
 - [ ] Trocar o 'em breve' pela página comercial: formatos, preços, alcance e como anunciar
