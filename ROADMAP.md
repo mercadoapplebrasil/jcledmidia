@@ -5,6 +5,7 @@ Página do painel de LED da avenida. Hoje é página 'em breve' com a animação
 Atualizado em 09/12/2026. Rotina, padrões e notificações: ver PADRAO.md no repositório Bolaoloteca.
 
 ## Feito
+- [x] Notificações (10/12): sino no topo; novidade do painel é mandada à mão pelo aviso.json
 - [x] Página em breve com animação, som e contato
 - [x] SEO: LocalBusiness, sitemap, robots
 - [x] Search Console verificado e sitemap enviado (05/12)
