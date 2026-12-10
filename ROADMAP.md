@@ -15,6 +15,7 @@ Atualizado em 09/12/2026. Rotina, padrões e notificações: ver PADRAO.md no re
 - [x] Vitrine "A JC Mídia também faz o seu site" com os 8 sites: Lotérica da Avenida, Bolão Loteca, Mercado Apple, Gol do Peixe, Carnitas, Time no Vermelho, Rooster Fighter e Folhinha do Brasil (09/12; o BetTrack saiu da vitrine a pedido do Vila)
 - [x] Kit de identidade visual (09/12) no Drive › DESENVOLVEDOR › SITES › JC LED
 - [x] Rodapé menor (09/12)
+- [x] **Versão 1.0 (10/12/2026): lançamento público.** O número da versão fica no rodapé; mudança grande daqui pra frente vira 1.1, 1.2…
 
 ## Próximos (em ordem)
 - [ ] Trocar o 'em breve' pela página comercial: formatos, preços, alcance e como anunciar
